@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O Subsolo · OASIS de Victor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="vista" aria-label="O Subsolo • Clube de música eletrônica"></canvas>
+<div id="controles">
+<button id="retornoShow" hidden>↶ Voltar ao cofre</button>
+<button id="som" aria-pressed="true">Som ligado</button>
+<button id="strobo" hidden></button>
+</div>
+<div id="ui">
+<section id="mesaShow" hidden aria-label="Set do Subsolo">
+<div id="linhaFaixa"><span id="nomeFaixa" aria-live="polite"></span><span id="tempoShow"></span></div>
+<input id="buscaShow" type="range" min="0" step=".01" value="0" aria-label="Posição na música">
+<button id="antFaixa" aria-label="Música anterior" title="Música anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h3v16H4zm16 0L8 12l12 8Z"/></svg></button>
+<button id="controleShow">Parar show</button>
+<button id="proxFaixa" aria-label="Próxima música" title="Próxima música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4h3v16h-3zM4 4l12 8-12 8Z"/></svg></button>
+<span id="erroFaixa" role="status" hidden></span></section>
+<div id="entrada">
+<div id="aviso" role="status">Este show usa luzes intermitentes. Você pode desligar o estrobo antes de entrar.</div>
+<button id="acao" disabled>Destravar o cofre</button>
+<p id="hint">WASD para andar · Arraste para olhar · 1 a 6 para mudar de faixa · E para pausar · Esc para voltar</p>
+</div>
+</div>
+<div id="pad"><i></i></div>
+<div id="load" role="status">O SUBSOLO<small id="estado">Preparando o palco…</small></div>
+<script>window.onerror=(m,f,l)=>{document.getElementById('estado').textContent=m+' · '+l}</script>
+<script src="vendor/motor.js"></script>
+<script src="src/base.js"></script>
+<script src="src/cofre.js"></script>
+<script src="faixas.js"></script>
+<script src="src/metal.js"></script>
+<script src="src/publico.js"></script>
+<script src="src/paineis.js"></script>
+<script src="src/cues-luz.js"></script>
+<script src="src/luz.js"></script>
+<script src="src/cinetica.js"></script>
+<script src="src/club.js"></script>
+<script src="src/regencia.js"></script>
+<script src="src/partitura.js"></script>
+<script src="src/grades.js"></script>
+<script src="src/festival.js"></script>
+<script src="src/efeitos.js"></script>
+<script src="src/subsolo.js"></script>
+<script src="src/visita.js"></script>
+</body>
+</html>

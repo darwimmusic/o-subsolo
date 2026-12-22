@@ -1,0 +1,31 @@
+*{box-sizing:border-box}body{margin:0;background:#0a1019;color:#fff3dc;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:none;font:15px/1.4 system-ui,sans-serif}canvas{position:fixed;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}#load{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(#1e313d,#070c17);letter-spacing:.63em;font-size:32px}#load small{font-size:12px;letter-spacing:.09em;margin-top:15px;color:#c9dedd}
+#ui{position:fixed;inset:auto 0 0;padding:70px 4vw max(3vh,env(safe-area-inset-bottom));text-align:center;pointer-events:none;background:linear-gradient(transparent,#09111d96);transition:opacity 1s}
+#ui p{margin:0;font-size:13px;letter-spacing:.025em;text-shadow:0 2px 4px #000}
+button{font:inherit;pointer-events:auto;color:#effffb;min-height:44px;border:1px solid #ffedcdaa;border-radius:25px;background:#0b1e26da;padding:9px 20px;cursor:pointer}button:hover{background:#1a3f44}
+#pad{display:none;position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(20px,env(safe-area-inset-bottom));width:98px;height:98px;border:1px solid #e0fffe94;border-radius:100%;background:#09232d4d;touch-action:none}#pad i{position:absolute;inset:32%;border-radius:50%;background:#a8ede9a1;box-shadow:0 0 20px #4aefde77;border:1px solid #b9ffff}
+[hidden]{display:none!important}
+#controles{flex-wrap:wrap;max-width:95vw;justify-content:flex-end;position:fixed;right:max(13px,env(safe-area-inset-right));top:max(13px,env(safe-area-inset-top));display:flex;gap:7px;z-index:3}
+#controles button{border-color:#d8fff85e;background:#0b1a25d1;backdrop-filter:blur(10px);font-size:12px;padding:7px 13px;min-height:36px}
+#mesaShow{--tom:#ff739b;pointer-events:auto;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;width:min(304px,94vw);margin:auto;padding:9px 12px 3px;color:white;background:#100c19df;border:1px solid #fff3;backdrop-filter:blur(12px);border-radius:20px;box-shadow:0 5px 22px #05020d42}
+#mesaShow button{display:flex;align-items:center;justify-content:center;gap:.62em;background:none;border:0;padding:0;min-height:44px;color:white;font-size:13px;white-space:nowrap}
+#mesaShow button:hover{background:#ffffff12}
+#mesaShow :focus-visible{outline:2px solid var(--tom);outline-offset:1px}
+#mesaShow svg{width:17px;fill:currentColor}
+#linhaFaixa{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:6px;padding:0 6px}
+#nomeFaixa{font-size:13px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tempoShow{font:11px ui-monospace,monospace;font-variant-numeric:tabular-nums;color:#e0daef;white-space:nowrap}
+#buscaShow{grid-column:1/-1;appearance:none;cursor:pointer;touch-action:none;border:0;background:linear-gradient(to right,var(--tom) var(--pct,0%),#ffffff42 var(--pct,0%)) center/100% 4px no-repeat;width:calc(100% - 12px);padding:0;margin:0 6px;height:27px}
+#buscaShow::-webkit-slider-thumb{appearance:none;width:13px;height:13px;border-radius:50%;background:var(--tom);box-shadow:0 0 10px var(--tom)}
+#buscaShow::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--tom)}
+#controleShow:before{content:'';height:11px;width:4px;border-inline:3px solid var(--tom)}
+#controleShow[data-pausa="1"]:before{width:0;height:0;border:6px solid transparent;border-right:0;border-left:10px solid var(--tom)}
+#erroFaixa{grid-column:1/-1;color:#ffe19c;font-size:12px;padding:0 4px 6px}
+@media(pointer:coarse){#mesaShow{position:fixed;bottom:max(14px,env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right));width:min(300px,calc(100vw - 142px));padding:8px 6px 2px}#buscaShow{height:34px}}
+@media(max-width:368px){#mesaShow button{font-size:11px;gap:4px}#nomeFaixa{font-size:11px}#tempoShow{font-size:10px}#linhaFaixa{padding:0 2px}}
+#acao{margin-bottom:10px;background:#171123dc;border-color:#f4c897}
+#aviso{margin:0 auto 14px;color:#ffd9a8;text-shadow:0 2px 12px #000;font-size:14px}
+#controleShow:focus-visible,#acao:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+#load{background:#0a0710;color:#ffc99e;font-size:clamp(20px,5vw,32px);letter-spacing:.3em}
+#load small{letter-spacing:.04em}
+@media(pointer:coarse){body[data-fase="pista"] #pad{display:block}#hint{max-width:32em;margin:auto}}
+@media(max-height:460px){#ui{padding-top:12px}#hint{display:none}#aviso{margin-bottom:6px}}
